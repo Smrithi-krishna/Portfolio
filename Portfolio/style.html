@@ -1,0 +1,1126 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Smrithi Krishna | Portfolio</title>
+
+    <meta
+        name="description"
+        content="Portfolio of Smrithi Krishna, a B.Tech CSE student building web apps, AI products, cybersecurity tools, and UI/UX case studies. Explore 30+ projects, achievements, certifications, and leadership."
+    >
+    <meta name="theme-color" content="#5F7A65">
+
+    <meta property="og:title" content="Smrithi Krishna | Portfolio">
+    <meta
+        property="og:description"
+        content="Web developer, AI builder, and open-source contributor. Explore my products, projects, achievements, and leadership."
+    >
+    <meta property="og:image" content="Smrithi.jpg">
+
+    <link rel="icon" href="logo.png">
+
+    <!-- Fonts: Outfit (UI/body) + Fraunces (editorial display serif) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Outfit:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet"
+    >
+
+    <!-- Icons -->
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    >
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- =========================================================
+     NAVIGATION BAR
+========================================================= -->
+
+<nav class="navbar" aria-label="Primary navigation">
+    <a href="#top" class="logo" aria-label="Smrithi Krishna Home">
+        <img src="logo.png" alt="Smrithi Krishna Logo">
+        <span class="logo-text">Smrithi</span>
+    </a>
+
+    <ul class="nav-links" id="primary-nav">
+        <li><a href="#projects">Products</a></li>
+        <li><a href="#about-me">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#achievements">Achievements</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+
+    <div class="nav-actions">
+        <a
+            href="https://drive.google.com/file/d/1i_gM64aybBhKrLEgzvncGXxlnUnVv9Ds/view?usp=drive_link"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="resume-btn"
+        >
+            <span>Resume</span>
+            <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+        </a>
+
+        <button
+            id="theme-toggle"
+            class="theme-toggle"
+            type="button"
+            aria-label="Toggle dark mode"
+            aria-pressed="false"
+        >
+            <i class="fa-solid fa-moon" aria-hidden="true"></i>
+        </button>
+
+        <button
+            type="button"
+            class="menu-btn"
+            aria-label="Open menu"
+            aria-expanded="false"
+            aria-controls="primary-nav"
+        >
+            <i class="fa-solid fa-bars" aria-hidden="true"></i>
+        </button>
+    </div>
+</nav>
+
+
+<!-- =========================================================
+     HERO
+========================================================= -->
+
+<header class="hero" id="top">
+    <div class="hero-ambient" aria-hidden="true"></div>
+    <div class="hero-grid-bg" aria-hidden="true"></div>
+
+    <div class="hero-content">
+        <div class="hero-left">
+            <p class="hero-tag">
+                <span class="status-dot" aria-hidden="true"></span>
+                B.Tech CSE Student &middot; Open to Opportunities
+            </p>
+
+            <h1>
+                Hi, I'm
+                <span>Smrithi Krishna</span>
+            </h1>
+
+            <h2 class="hero-subtitle">
+                <span id="typing">Computer Science Engineering Student</span>
+                <span class="typing-cursor" aria-hidden="true">|</span>
+            </h2>
+
+            <p class="hero-description">
+                Building practical web apps, AI companions, cybersecurity tools,
+                and thoughtful UI/UX experiences — learning in public through
+                hackathons, internships, and open source.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="#projects" class="btn-primary">
+                    <i class="fa-solid fa-layer-group" aria-hidden="true"></i>
+                    Explore Products
+                </a>
+
+                <a
+                    href="https://drive.google.com/file/d/1RVijHca5Z-SXVgbJho8I0wNhLrglUve1/view?usp=drive_link"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="btn-secondary"
+                >
+                    <i class="fa-regular fa-file-lines" aria-hidden="true"></i>
+                    View Resume
+                </a>
+
+                <a href="#contact" class="btn-outline">
+                    Contact Me
+                </a>
+            </div>
+
+           
+            
+        </div>
+
+        <div class="hero-right">
+            <div class="hero-portrait-stage">
+                <div class="image-wrapper">
+                    <img src="Smrithi.jpg" alt="Smrithi Krishna">
+                </div>
+                
+            </div>
+        </div>
+    </div>
+</header>
+
+
+<!-- =========================================================
+     HIGHLIGHTS / METRICS STRIP
+========================================================= -->
+
+<div class="metrics-strip" role="region" aria-label="Portfolio highlights">
+    <div class="metrics-inner">
+        <a href="#projects" class="metric-item">
+            <strong>30</strong>
+            <span>Products &amp; Builds</span>
+        </a>
+        <div class="metric-divider" aria-hidden="true"></div>
+        <a href="#achievements" class="metric-item">
+            <strong>45+</strong>
+            <span>Merged Open-Source PRs</span>
+        </a>
+        <div class="metric-divider" aria-hidden="true"></div>
+        <a href="#achievements" class="metric-item">
+            <strong>Top 10</strong>
+            <span>Hack Day &amp; BREACHPOINT CTF</span>
+        </a>
+        <div class="metric-divider" aria-hidden="true"></div>
+        <a href="#education" class="metric-item">
+            <strong>9.36</strong>
+            <span>B.Tech CSE SGPA</span>
+        </a>
+    </div>
+</div>
+
+
+<!-- =========================================================
+     PRODUCTS & PROJECTS HUB
+========================================================= -->
+
+<section id="projects" class="section-alt">
+    <div class="container">
+        <div class="section-heading">
+            <span class="eyebrow">Shipped Work &amp; Builds</span>
+            <h2>Products &amp; Projects</h2>
+            <p class="section-subtext">
+                Browse everything I've built — filter by category, search by stack, or launch live demos in one click.
+            </p>
+        </div>
+
+        <!-- FEATURED SPOTLIGHT (populated from projects-data.js) -->
+        <div class="featured-header">
+            <h3>
+                <i class="fa-solid fa-star" aria-hidden="true"></i>
+                Latest made
+            </h3>
+            <span class="featured-hint">Direct access to top shipped work</span>
+        </div>
+        <div class="featured-grid" id="featuredProjectsGrid"></div>
+
+        <!-- EXPLORER TOOLBAR -->
+        <div class="catalog-toolbar" id="productsCatalog">
+            <div class="toolbar-top">
+                <div class="search-box">
+                    <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+                    <input
+                        type="search"
+                        id="projectSearch"
+                        placeholder="Search products, tech stack, or keywords... (Press /)"
+                        aria-label="Search products and projects"
+                        autocomplete="off"
+                    >
+                    <button
+                        type="button"
+                        id="clearSearchBtn"
+                        class="search-clear"
+                        aria-label="Clear search"
+                        hidden
+                    >
+                        <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+                    </button>
+                </div>
+
+                <div class="view-switcher" role="group" aria-label="Choose project view mode">
+                    <button
+                        type="button"
+                        class="view-btn active"
+                        data-view="grid"
+                        aria-pressed="true"
+                    >
+                        <i class="fa-solid fa-border-all" aria-hidden="true"></i>
+                        <span>Grid</span>
+                    </button>
+                    <button
+                        type="button"
+                        class="view-btn"
+                        data-view="list"
+                        aria-pressed="false"
+                    >
+                        <i class="fa-solid fa-list" aria-hidden="true"></i>
+                        <span>List</span>
+                    </button>
+                    <button
+                        type="button"
+                        class="view-btn"
+                        data-view="carousel"
+                        aria-pressed="false"
+                    >
+                        <i class="fa-solid fa-vr-cardboard" aria-hidden="true"></i>
+                        <span>3D Showcase</span>
+                    </button>
+                </div>
+            </div>
+
+            <div class="filter-bar" role="tablist" aria-label="Filter products by category" id="projectFilters"></div>
+
+            <div class="results-meta" id="resultsMeta">
+                <span id="resultsCount">Showing 30 of 30 products</span>
+                <button type="button" id="resetFiltersBtn" class="reset-btn" hidden>
+                    <i class="fa-solid fa-rotate-left" aria-hidden="true"></i>
+                    Reset filters
+                </button>
+            </div>
+        </div>
+
+        <!-- GRID / LIST CATALOG CONTAINER -->
+        <div id="catalogViewWrap">
+            <div class="products-grid" id="productsGrid" aria-live="polite"></div>
+
+            <div class="empty-state" id="emptyState" hidden>
+                <i class="fa-regular fa-folder-open" aria-hidden="true"></i>
+                <h3>No matching products found</h3>
+                <p>Try a different keyword or switch back to all categories.</p>
+                <button type="button" class="btn-primary" id="emptyResetBtn">
+                    Show all products
+                </button>
+            </div>
+        </div>
+
+        <!-- 3D CURVED LENS CAROUSEL (preserved & toggleable) -->
+        <div id="carouselViewWrap" hidden>
+            <div
+                class="clc-root lens-root"
+                id="lens"
+                tabindex="0"
+                role="region"
+                aria-roledescription="carousel"
+                aria-label="Projects 3D showcase carousel"
+                style="--clc-ink: #f3ede4; --clc-font: 'Fraunces', Georgia, 'Times New Roman', serif;"
+            >
+                <canvas class="clc-canvas" aria-hidden="true"></canvas>
+                <img class="clc-fallback" alt="">
+                <div class="clc-glow" aria-hidden="true"></div>
+                <div class="clc-grain" aria-hidden="true"></div>
+
+                <div class="clc-top">
+                    <b>Selected Work &middot; 3D Showcase</b>
+                    <span>Drag or use arrow keys</span>
+                </div>
+
+                <div class="clc-copy" aria-live="polite"></div>
+
+                <div class="clc-ctl">
+                    <span class="clc-count"></span>
+                    <span class="clc-bar" aria-hidden="true"><span></span></span>
+                    <div class="clc-btns">
+                        <button type="button" class="clc-btn" data-dir="-1" aria-label="Previous project">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7" /></svg>
+                        </button>
+                        <button type="button" class="clc-btn" data-dir="1" aria-label="Next project">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7" /></svg>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <noscript>
+            <p class="lens-noscript">
+                Enable JavaScript to search and filter products, or explore everything on
+                <a href="https://github.com/Smrithi-krishna" target="_blank" rel="noopener noreferrer">GitHub</a>.
+            </p>
+        </noscript>
+    </div>
+</section>
+
+
+<!-- =========================================================
+     ABOUT
+========================================================= -->
+
+<section id="about-me">
+    <div class="container">
+        <div class="section-heading">
+            <span class="eyebrow">Get To Know Me</span>
+            <h2>About Me</h2>
+        </div>
+
+        <div class="about-container">
+            <div class="about-left">
+                <div class="about-card-main">
+                    <h3>Who Am I?</h3>
+                    <p>
+                        I'm Smrithi Krishna, a Computer Science Engineering
+                        student interested in building practical solutions
+                        through technology.
+                    </p>
+                    <p>
+                        My interests include Web Development, Software
+                        Development, UI/UX Design, Cybersecurity,
+                        Artificial Intelligence, and Open Source.
+                        I enjoy learning by building projects,
+                        contributing to open-source communities,
+                        and exploring new technologies.
+                    </p>
+                    <p>
+                        Alongside technical development, I actively participate
+                        in student activities, technical events, and community
+                        initiatives, continuously developing my communication,
+                        teamwork, teaching, and leadership skills.
+                    </p>
+                </div>
+            </div>
+
+            <div class="about-right">
+                <div class="info-card">
+                    <i class="fa-solid fa-graduation-cap" aria-hidden="true"></i>
+                    <h4>Education</h4>
+                    <p>B.Tech CSE<br>2025 – 2029</p>
+                </div>
+                <div class="info-card">
+                    <i class="fa-solid fa-laptop-code" aria-hidden="true"></i>
+                    <h4>Interests</h4>
+                    <p>Web Dev, Software Engineering &amp; AI</p>
+                </div>
+                <div class="info-card">
+                    <i class="fa-solid fa-pen-ruler" aria-hidden="true"></i>
+                    <h4>Design</h4>
+                    <p>UI/UX Design, Figma &amp; Brand Identity</p>
+                </div>
+                <div class="info-card">
+                    <i class="fa-solid fa-shield-halved" aria-hidden="true"></i>
+                    <h4>Cybersecurity</h4>
+                    <p>CTFs &amp; Security Fundamentals</p>
+                </div>
+                <div class="info-card">
+                    <i class="fa-solid fa-handshake" aria-hidden="true"></i>
+                    <h4>Opportunities</h4>
+                    <p>Open to Internships &amp; Collaboration</p>
+                </div>
+                <div class="info-card">
+                    <i class="fa-solid fa-rocket" aria-hidden="true"></i>
+                    <h4>Career Goal</h4>
+                    <p>Aspiring Software Developer</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<!-- =========================================================
+     EDUCATION
+========================================================= -->
+
+<section id="education" class="section-alt">
+    <div class="container">
+        <div class="section-heading">
+            <span class="eyebrow">Academic Journey</span>
+            <h2>Education</h2>
+        </div>
+
+        <div class="timeline">
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <span class="timeline-year">2025 – 2029</span>
+                    <h3>B.Tech in Computer Science Engineering</h3>
+                    <h4>Rajagiri School of Engineering and Technology</h4>
+                    <p>
+                        Pursuing Bachelor's degree in Computer Science
+                        Engineering with a strong focus on software
+                        development, problem-solving, and emerging
+                        technologies.
+                    </p>
+                    <div class="timeline-badge">SGPA: 9.36</div>
+                </div>
+            </div>
+
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <span class="timeline-year">2023 – 2025</span>
+                    <h3>Higher Secondary Education</h3>
+                    <h4>Sree Narayana Higher Secondary School, Okkal</h4>
+                    <p>
+                        Completed Higher Secondary Education with
+                        excellent academic performance and a strong
+                        foundation in science.
+                    </p>
+                    <div class="timeline-badge">99.4%</div>
+                </div>
+            </div>
+
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <span class="timeline-year">2011 – 2023</span>
+                    <h3>Secondary Education</h3>
+                    <h4>Amrita Vidyalayam</h4>
+                    <p>
+                        Built strong academic fundamentals and developed
+                        curiosity towards technology and innovation.
+                    </p>
+                    <div class="timeline-badge">91.4%</div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<!-- =========================================================
+     SKILLS (tech stack marquee)
+========================================================= -->
+
+<section id="skills">
+    <div class="container">
+        <div class="section-heading">
+            <span class="eyebrow">My Expertise</span>
+            <h2>Tech Stack</h2>
+        </div>
+
+        <div class="stack-marquee">
+            <div class="marquee" style="--duration: 34s;">
+                <div class="marquee-track">
+                    <div class="marquee-group">
+                        <span class="tech-chip"><i class="fa-brands fa-html5" aria-hidden="true"></i>HTML5</span>
+                        <span class="tech-chip"><i class="fa-brands fa-css3-alt" aria-hidden="true"></i>CSS3</span>
+                        <span class="tech-chip"><i class="fa-brands fa-js" aria-hidden="true"></i>JavaScript</span>
+                        <span class="tech-chip"><i class="fa-brands fa-react" aria-hidden="true"></i>React</span>
+                        <span class="tech-chip"><i class="fa-brands fa-node-js" aria-hidden="true"></i>Node.js</span>
+                        <span class="tech-chip"><i class="fa-brands fa-python" aria-hidden="true"></i>Python</span>
+                        <span class="tech-chip"><i class="fa-brands fa-java" aria-hidden="true"></i>Java</span>
+                        <span class="tech-chip"><span class="tech-dot" aria-hidden="true"></span>C</span>
+                        <span class="tech-chip"><i class="fa-brands fa-git-alt" aria-hidden="true"></i>Git</span>
+                        <span class="tech-chip"><i class="fa-brands fa-github" aria-hidden="true"></i>GitHub</span>
+                        <span class="tech-chip"><i class="fa-brands fa-figma" aria-hidden="true"></i>Figma</span>
+                        <span class="tech-chip"><i class="fa-brands fa-linux" aria-hidden="true"></i>Linux</span>
+                        <span class="tech-chip"><i class="fa-brands fa-google" aria-hidden="true"></i>Google Cloud</span>
+                    </div>
+                    <div class="marquee-group" aria-hidden="true">
+                        <span class="tech-chip"><i class="fa-brands fa-html5" aria-hidden="true"></i>HTML5</span>
+                        <span class="tech-chip"><i class="fa-brands fa-css3-alt" aria-hidden="true"></i>CSS3</span>
+                        <span class="tech-chip"><i class="fa-brands fa-js" aria-hidden="true"></i>JavaScript</span>
+                        <span class="tech-chip"><i class="fa-brands fa-react" aria-hidden="true"></i>React</span>
+                        <span class="tech-chip"><i class="fa-brands fa-node-js" aria-hidden="true"></i>Node.js</span>
+                        <span class="tech-chip"><i class="fa-brands fa-python" aria-hidden="true"></i>Python</span>
+                        <span class="tech-chip"><i class="fa-brands fa-java" aria-hidden="true"></i>Java</span>
+                        <span class="tech-chip"><span class="tech-dot" aria-hidden="true"></span>C</span>
+                        <span class="tech-chip"><i class="fa-brands fa-git-alt" aria-hidden="true"></i>Git</span>
+                        <span class="tech-chip"><i class="fa-brands fa-github" aria-hidden="true"></i>GitHub</span>
+                        <span class="tech-chip"><i class="fa-brands fa-figma" aria-hidden="true"></i>Figma</span>
+                        <span class="tech-chip"><i class="fa-brands fa-linux" aria-hidden="true"></i>Linux</span>
+                        <span class="tech-chip"><i class="fa-brands fa-google" aria-hidden="true"></i>Google Cloud</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="marquee reverse" style="--duration: 42s;">
+                <div class="marquee-track">
+                    <div class="marquee-group">
+                        <span class="tech-chip"><span class="tech-dot" aria-hidden="true"></span>FastAPI</span>
+                        <span class="tech-chip"><span class="tech-dot" aria-hidden="true"></span>Streamlit</span>
+                        <span class="tech-chip"><span class="tech-dot" aria-hidden="true"></span>Gemini API</span>
+                        <span class="tech-chip"><span class="tech-dot" aria-hidden="true"></span>Google ADK</span>
+                        <span class="tech-chip"><span class="tech-dot" aria-hidden="true"></span>RAG</span>
+                        <span class="tech-chip"><span class="tech-dot" aria-hidden="true"></span>n8n</span>
+                        <span class="tech-chip"><span class="tech-dot" aria-hidden="true"></span>Tailwind CSS</span>
+                        <span class="tech-chip"><span class="tech-dot" aria-hidden="true"></span>Vite</span>
+                        <span class="tech-chip"><span class="tech-dot" aria-hidden="true"></span>Vercel</span>
+                        <span class="tech-chip"><span class="tech-dot" aria-hidden="true"></span>PostgreSQL</span>
+                        <span class="tech-chip"><span class="tech-dot" aria-hidden="true"></span>Canva</span>
+                        <span class="tech-chip"><span class="tech-dot" aria-hidden="true"></span>Generative AI</span>
+                        <span class="tech-chip"><span class="tech-dot" aria-hidden="true"></span>Cybersecurity</span>
+                        <span class="tech-chip"><span class="tech-dot" aria-hidden="true"></span>Network Security</span>
+                        <span class="tech-chip"><span class="tech-dot" aria-hidden="true"></span>Open Source</span>
+                    </div>
+                    <div class="marquee-group" aria-hidden="true">
+                        <span class="tech-chip"><span class="tech-dot" aria-hidden="true"></span>FastAPI</span>
+                        <span class="tech-chip"><span class="tech-dot" aria-hidden="true"></span>Streamlit</span>
+                        <span class="tech-chip"><span class="tech-dot" aria-hidden="true"></span>Gemini API</span>
+                        <span class="tech-chip"><span class="tech-dot" aria-hidden="true"></span>Google ADK</span>
+                        <span class="tech-chip"><span class="tech-dot" aria-hidden="true"></span>RAG</span>
+                        <span class="tech-chip"><span class="tech-dot" aria-hidden="true"></span>n8n</span>
+                        <span class="tech-chip"><span class="tech-dot" aria-hidden="true"></span>Tailwind CSS</span>
+                        <span class="tech-chip"><span class="tech-dot" aria-hidden="true"></span>Vite</span>
+                        <span class="tech-chip"><span class="tech-dot" aria-hidden="true"></span>Vercel</span>
+                        <span class="tech-chip"><span class="tech-dot" aria-hidden="true"></span>PostgreSQL</span>
+                        <span class="tech-chip"><span class="tech-dot" aria-hidden="true"></span>Canva</span>
+                        <span class="tech-chip"><span class="tech-dot" aria-hidden="true"></span>Generative AI</span>
+                        <span class="tech-chip"><span class="tech-dot" aria-hidden="true"></span>Cybersecurity</span>
+                        <span class="tech-chip"><span class="tech-dot" aria-hidden="true"></span>Network Security</span>
+                        <span class="tech-chip"><span class="tech-dot" aria-hidden="true"></span>Open Source</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <p class="stack-note">
+            Languages, frameworks, cloud and tools I use most, from coursework to hackathons.
+        </p>
+    </div>
+</section>
+
+
+<!-- =========================================================
+     ACHIEVEMENTS
+========================================================= -->
+
+<section id="achievements" class="section-alt">
+    <div class="container">
+        <div class="section-heading">
+            <span class="eyebrow">Recognition</span>
+            <h2>Achievements</h2>
+        </div>
+
+        <div class="highlights-grid">
+            <div class="highlight-card achievement">
+                <div class="highlight-icon"><i class="fa-solid fa-trophy" aria-hidden="true"></i></div>
+                <h3>2nd Place — Coder of the Month</h3>
+                <p>CSI RSB RSET &bull; July 2026</p>
+            </div>
+
+            <div class="highlight-card achievement">
+                <div class="highlight-icon"><i class="fa-solid fa-code-branch" aria-hidden="true"></i></div>
+                <h3>45+ Pull Requests Merged</h3>
+                <p>GirlScript Summer of Code 2026</p>
+            </div>
+
+            <div class="highlight-card achievement">
+                <div class="highlight-icon"><i class="fa-solid fa-medal" aria-hidden="true"></i></div>
+                <h3>Final 6 — SecureSphere</h3>
+                <p>Women &amp; Child Safety Ideathon 2026</p>
+            </div>
+
+            <div class="highlight-card achievement">
+                <div class="highlight-icon"><i class="fa-solid fa-star" aria-hidden="true"></i></div>
+                <h3>Adobe University Hackathon</h3>
+                <p>Shortlisted for Round 2 &bull; 2026</p>
+            </div>
+
+            <div class="highlight-card achievement">
+                <div class="highlight-icon"><i class="fa-solid fa-flag" aria-hidden="true"></i></div>
+                <h3>Top 10 — BREACHPOINT CTF</h3>
+                <p>IEEE RAS Kerala Chapter &bull; 58 of 72 challenges solved</p>
+            </div>
+
+            <div class="highlight-card achievement">
+                <div class="highlight-icon"><i class="fa-solid fa-hammer" aria-hidden="true"></i></div>
+                <h3>Top 80 — CogniCraft'26</h3>
+                <p>Solo builder &bull; shortlisted from 470+ applications</p>
+            </div>
+
+            <div class="highlight-card achievement">
+                <div class="highlight-icon"><i class="fa-solid fa-rocket" aria-hidden="true"></i></div>
+                <h3>Top 10 Teams — Hack Day Kochi 2026</h3>
+                <p>Software track &bull; Cooked? AI Hackathon Mentor</p>
+            </div>
+
+            <div class="highlight-card achievement">
+                <div class="highlight-icon"><i class="fa-solid fa-circle-check" aria-hidden="true"></i></div>
+                <h3>Selected — Codex Nightline</h3>
+                <p>OpenAI Build Week Community Hackathon, Kochi Metro</p>
+            </div>
+
+            <div class="highlight-card achievement">
+                <div class="highlight-icon"><i class="fa-solid fa-bullhorn" aria-hidden="true"></i></div>
+                <h3>Regional Pitch — HACK'KP</h3>
+                <p>Kerala Police CyberDome &bull; AI investigation assistant</p>
+            </div>
+
+            <div class="highlight-card achievement">
+                <div class="highlight-icon"><i class="fa-solid fa-award" aria-hidden="true"></i></div>
+                <h3>520/520 — Kerala State Board Plus One</h3>
+                <p>Featured in an interview with Exam Winner Learning App</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<!-- =========================================================
+     CERTIFICATIONS
+========================================================= -->
+
+<section id="certifications">
+    <div class="container">
+        <div class="section-heading">
+            <span class="eyebrow">Learning &amp; Development</span>
+            <h2>Certifications &amp; Programs</h2>
+        </div>
+
+        <div class="highlights-grid">
+            <div class="highlight-card program">
+                <span class="card-kind">Program</span>
+                <div class="highlight-icon"><i class="fa-solid fa-cloud" aria-hidden="true"></i></div>
+                <h3>Google Cloud Gen AI Academy</h3>
+                <p>APAC Cohort 3</p>
+            </div>
+
+            <div class="highlight-card program">
+                <span class="card-kind">Program</span>
+                <div class="highlight-icon"><i class="fa-solid fa-graduation-cap" aria-hidden="true"></i></div>
+                <h3>Infosys Springboard Internship 7.0</h3>
+                <p>Virtual internship program</p>
+            </div>
+
+            <!--<div class="highlight-card program">
+                <span class="card-kind">Program</span>
+                <div class="highlight-icon"><i class="fa-brands fa-figma" aria-hidden="true"></i></div>
+                <h3>Figma Make-a-thon</h3>
+                <p>Onam Edition 2026</p>
+            </div>-->
+
+            <div class="highlight-card certification">
+                <span class="card-kind is-cert">Certification</span>
+                <div class="highlight-icon"><i class="fa-solid fa-certificate" aria-hidden="true"></i></div>
+                <h3>NPTEL — The Joy of Computing using Python</h3>
+                <p>Elite &bull; 88%</p>
+            </div>
+
+            <div class="highlight-card certification">
+                <span class="card-kind is-cert">Certification</span>
+                <div class="highlight-icon"><i class="fa-solid fa-shield-halved" aria-hidden="true"></i></div>
+                <h3>Cisco Introduction to Cybersecurity</h3>
+                <p>Cybersecurity certification</p>
+            </div>
+
+            <div class="highlight-card certification">
+                <span class="card-kind is-cert">Certification</span>
+                <div class="highlight-icon"><i class="fa-solid fa-award" aria-hidden="true"></i></div>
+                <h3>Digital 101</h3>
+                <p>Gold &bull; 93%</p>
+            </div>
+
+
+            <div class="highlight-card certification">
+                <span class="card-kind is-cert">Badge</span>
+                <div class="highlight-icon"><i class="fa-brands fa-aws" aria-hidden="true"></i></div>
+                <h3>AWS Educate</h3>
+                <p>AWS Educate badge</p>
+            </div>
+
+
+            <div class="highlight-card program">
+                <span class="card-kind">Program</span>
+                <div class="highlight-icon"><i class="fa-solid fa-microchip" aria-hidden="true"></i></div>
+                <h3>Women Who Master — AI &amp; ML</h3>
+                <p>Logitech &times; Aspire For Her &bull; Certificate of Participation</p>
+            </div>
+
+            <div class="highlight-card certification">
+                <span class="card-kind is-cert">Badge</span>
+                <div class="highlight-icon"><i class="fa-solid fa-database" aria-hidden="true"></i></div>
+                <h3>MongoDB Overview Skill Badge</h3>
+                <p>Skill badge</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<!-- =========================================================
+     LEADERSHIP & EXPERIENCE
+========================================================= -->
+
+<section id="experience" class="section-alt">
+    <div class="container">
+        <div class="section-heading">
+            <span class="eyebrow">Beyond Projects</span>
+            <h2>Leadership &amp; Experience</h2>
+        </div>
+
+        <div class="experience-grid">
+            <div class="experience-card">
+                <div class="experience-icon"><i class="fa-solid fa-users" aria-hidden="true"></i></div>
+                <div class="experience-content">
+                    <span class="experience-tag">Quiz Club &bull; RSET</span>
+                    <h3>Technical &amp; Event Coordination Co-Lead</h3>
+                    <p>Planned student events, prepared quiz content, managed scoring, and hosted quiz rounds.</p>
+                    <p>Hosted “In Conversation: A Career in Aviation” with an industry professional.</p>
+                    <div class="experience-tags">
+                        <span>Leadership</span>
+                        <span>Event Coordination</span>
+                        <span>Communication</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="experience-card">
+                <div class="experience-icon"><i class="fa-solid fa-school" aria-hidden="true"></i></div>
+                <div class="experience-content">
+                    <span class="experience-tag">Quiz Club &bull; RSET</span>
+                    <h3>School Outreach Programme</h3>
+                    <p>Conducted an origami and interactive activity session for 3rd and 4th grade students.</p>
+                    <p>Guided students through activities while developing communication, teamwork, and group-management skills.</p>
+                    <div class="experience-tags">
+                        <span>Teaching</span>
+                        <span>Teamwork</span>
+                        <span>Communication</span>
+                        <span>Group Management</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="experience-card">
+                <div class="experience-icon"><i class="fa-solid fa-code-branch" aria-hidden="true"></i></div>
+                <div class="experience-content">
+                    <span class="experience-tag">Open Source</span>
+                    <h3>GirlScript Summer of Code 2026</h3>
+                    <p>Contributed to open-source projects with 45+ merged pull requests during the program.</p>
+                    <div class="experience-tags">
+                        <span>Open Source</span>
+                        <span>Git</span>
+                        <span>GitHub</span>
+                        <span>Collaboration</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="experience-card">
+                <div class="experience-icon"><i class="fa-solid fa-briefcase" aria-hidden="true"></i></div>
+                <div class="experience-content">
+                    <span class="experience-tag">Internship &bull; Infosys Springboard</span>
+                    <h3>Infosys Springboard Internship 7.0 – Batch 5</h3>
+                    <p>8-week virtual internship in software development, selected after completing prerequisite courses and a video-proctored assessment.</p>
+                    <div class="experience-tags">
+                        <span>Internship</span>
+                        <span>Virtual</span>
+                        <span>Software Development</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="experience-card">
+                <div class="experience-icon"><i class="fa-solid fa-ticket" aria-hidden="true"></i></div>
+                <div class="experience-content">
+                    <span class="experience-tag">Volunteering &bull; GDG Cochin</span>
+                    <h3>Volunteer, Speaker Management - DevFest Kochi 2026</h3>
+                    <p>Selected for the speaker management team and assigned to the Workshop Lab in Track 2 (December 6, 2026). My first volunteering experience outside college.</p>
+                    <div class="experience-tags">
+                        <span>Volunteering</span>
+                        <span>Event Management</span>
+                        <span>Community</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="experience-card">
+                <div class="experience-icon"><i class="fa-solid fa-chalkboard-user" aria-hidden="true"></i></div>
+                <div class="experience-content">
+                    <span class="experience-tag">Teaching &bull; RSET IEDC &times; IIC RSET</span>
+                    <h3>Resource Person - Beyond the Blackboard, Day 4</h3>
+                    <p>Taught HTML tags and webpage fundamentals to high-school students at St. Francis Assisi EM High School, Athani (November 28, 2026), through live demos and hands-on activities.</p>
+                    <div class="experience-tags">
+                        <span>Teaching</span>
+                        <span>HTML</span>
+                        <span>Public Speaking</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="experience-card">
+                <div class="experience-icon"><i class="fa-solid fa-comments" aria-hidden="true"></i></div>
+                <div class="experience-content">
+                    <span class="experience-tag">Community &bull; GitHub Dev Days</span>
+                    <h3>Speaker — GitHub Dev Days Kochi</h3>
+                    <p>Called on to present to the group at GitHub Dev Days Kochi (TinkerHub, Kalamassery), and worked hands-on with GitHub Copilot's agent workflow.</p>
+                    <div class="experience-tags">
+                        <span>Public Speaking</span>
+                        <span>GitHub Copilot</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<!-- =========================================================
+     OPEN SOURCE
+========================================================= -->
+
+<section id="open-source">
+    <div class="container">
+        <div class="section-heading">
+            <span class="eyebrow">Give Back</span>
+            <h2>Open Source Repositories</h2>
+            <p class="section-subtext">
+                Forked repositories and open-source work from GirlScript Summer of Code and learning in public.
+            </p>
+        </div>
+
+        <div class="repo-toolbar">
+            <div class="search-box search-box-compact">
+                <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+                <input
+                    type="search"
+                    id="repoSearch"
+                    placeholder="Filter 18 repositories..."
+                    aria-label="Filter open source repositories"
+                    autocomplete="off"
+                >
+            </div>
+            <span class="repo-count" id="repoCount">18 repositories</span>
+        </div>
+
+        <div class="repo-grid" id="repoGrid">
+            <a class="repo-chip" href="https://github.com/Smrithi-krishna/CODEVIBE-" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github" aria-hidden="true"></i><span>CODEVIBE-</span><i class="fa-solid fa-arrow-up-right-from-square chip-arrow" aria-hidden="true"></i></a>
+            <a class="repo-chip" href="https://github.com/Smrithi-krishna/Eventra" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github" aria-hidden="true"></i><span>Eventra</span><i class="fa-solid fa-arrow-up-right-from-square chip-arrow" aria-hidden="true"></i></a>
+            <a class="repo-chip" href="https://github.com/Smrithi-krishna/Travel-Plans-" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github" aria-hidden="true"></i><span>Travel-Plans-</span><i class="fa-solid fa-arrow-up-right-from-square chip-arrow" aria-hidden="true"></i></a>
+            <a class="repo-chip" href="https://github.com/Smrithi-krishna/PrepPilot" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github" aria-hidden="true"></i><span>PrepPilot</span><i class="fa-solid fa-arrow-up-right-from-square chip-arrow" aria-hidden="true"></i></a>
+            <a class="repo-chip" href="https://github.com/Smrithi-krishna/DevPath" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github" aria-hidden="true"></i><span>DevPath</span><i class="fa-solid fa-arrow-up-right-from-square chip-arrow" aria-hidden="true"></i></a>
+            <a class="repo-chip" href="https://github.com/Smrithi-krishna/100_days_100_web_project" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github" aria-hidden="true"></i><span>100_days_100_web_project</span><i class="fa-solid fa-arrow-up-right-from-square chip-arrow" aria-hidden="true"></i></a>
+            <a class="repo-chip" href="https://github.com/Smrithi-krishna/story-spark-ai" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github" aria-hidden="true"></i><span>story-spark-ai</span><i class="fa-solid fa-arrow-up-right-from-square chip-arrow" aria-hidden="true"></i></a>
+            <a class="repo-chip" href="https://github.com/Smrithi-krishna/VoiceForge" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github" aria-hidden="true"></i><span>VoiceForge</span><i class="fa-solid fa-arrow-up-right-from-square chip-arrow" aria-hidden="true"></i></a>
+            <a class="repo-chip" href="https://github.com/Smrithi-krishna/NyayaVanni" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github" aria-hidden="true"></i><span>NyayaVanni</span><i class="fa-solid fa-arrow-up-right-from-square chip-arrow" aria-hidden="true"></i></a>
+            <a class="repo-chip" href="https://github.com/Smrithi-krishna/pdfToPng" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github" aria-hidden="true"></i><span>pdfToPng</span><i class="fa-solid fa-arrow-up-right-from-square chip-arrow" aria-hidden="true"></i></a>
+            <a class="repo-chip" href="https://github.com/Smrithi-krishna/Debugra" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github" aria-hidden="true"></i><span>Debugra</span><i class="fa-solid fa-arrow-up-right-from-square chip-arrow" aria-hidden="true"></i></a>
+            <a class="repo-chip" href="https://github.com/Smrithi-krishna/Brownie-Bliss" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github" aria-hidden="true"></i><span>Brownie-Bliss</span><i class="fa-solid fa-arrow-up-right-from-square chip-arrow" aria-hidden="true"></i></a>
+            <a class="repo-chip" href="https://github.com/Smrithi-krishna/devtrack" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github" aria-hidden="true"></i><span>devtrack</span><i class="fa-solid fa-arrow-up-right-from-square chip-arrow" aria-hidden="true"></i></a>
+            <a class="repo-chip" href="https://github.com/Smrithi-krishna/Conn" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github" aria-hidden="true"></i><span>Conn</span><i class="fa-solid fa-arrow-up-right-from-square chip-arrow" aria-hidden="true"></i></a>
+            <a class="repo-chip" href="https://github.com/Smrithi-krishna/Learnova" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github" aria-hidden="true"></i><span>Learnova</span><i class="fa-solid fa-arrow-up-right-from-square chip-arrow" aria-hidden="true"></i></a>
+            <a class="repo-chip" href="https://github.com/Smrithi-krishna/UIverse" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github" aria-hidden="true"></i><span>UIverse</span><i class="fa-solid fa-arrow-up-right-from-square chip-arrow" aria-hidden="true"></i></a>
+            <a class="repo-chip" href="https://github.com/Smrithi-krishna/Hall-of-PRs" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github" aria-hidden="true"></i><span>Hall-of-PRs</span><i class="fa-solid fa-arrow-up-right-from-square chip-arrow" aria-hidden="true"></i></a>
+            <a class="repo-chip" href="https://github.com/Smrithi-krishna/First_opensource_repo" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github" aria-hidden="true"></i><span>First_opensource_repo</span><i class="fa-solid fa-arrow-up-right-from-square chip-arrow" aria-hidden="true"></i></a>
+        </div>
+    </div>
+</section>
+
+
+<!-- =========================================================
+     CONTACT
+========================================================= -->
+
+<section id="contact" class="section-alt">
+    <div class="container">
+        <div class="section-heading">
+            <span class="eyebrow">Let's Connect</span>
+            <h2>Contact Me</h2>
+        </div>
+
+        <div class="contact-container">
+            <div class="contact-info">
+                <h3>Let's Build Something Together</h3>
+                <p>
+                    I'm always open to discussing projects,
+                    internships, collaboration opportunities,
+                    and new ideas.
+                </p>
+
+                <div class="contact-links-list">
+                    <div class="contact-item-row">
+                        <a href="mailto:smrithikrishna29@gmail.com" class="contact-item">
+                            <span class="contact-icon"><i class="fa-solid fa-envelope" aria-hidden="true"></i></span>
+                            <span class="contact-text">
+                                <small>Email</small>
+                                <strong>smrithikrishna29@gmail.com</strong>
+                            </span>
+                        </a>
+                        <button
+                            type="button"
+                            class="copy-email-btn"
+                            id="copyEmailBtn"
+                            data-email="smrithikrishna29@gmail.com"
+                            aria-label="Copy email address"
+                            title="Copy email"
+                        >
+                            <i class="fa-regular fa-copy" aria-hidden="true"></i>
+                            <span>Copy</span>
+                        </button>
+                    </div>
+
+                    <a href="https://github.com/Smrithi-krishna" target="_blank" rel="noopener noreferrer" class="contact-item">
+                        <span class="contact-icon"><i class="fa-brands fa-github" aria-hidden="true"></i></span>
+                        <span class="contact-text">
+                            <small>GitHub</small>
+                            <strong>github.com/Smrithi-krishna</strong>
+                        </span>
+                        <i class="fa-solid fa-arrow-up-right-from-square contact-ext" aria-hidden="true"></i>
+                    </a>
+
+                    <a href="https://www.linkedin.com/in/smrithi-krishna-741a37374/" target="_blank" rel="noopener noreferrer" class="contact-item">
+                        <span class="contact-icon"><i class="fa-brands fa-linkedin" aria-hidden="true"></i></span>
+                        <span class="contact-text">
+                            <small>LinkedIn</small>
+                            <strong>Smrithi Krishna</strong>
+                        </span>
+                        <i class="fa-solid fa-arrow-up-right-from-square contact-ext" aria-hidden="true"></i>
+                    </a>
+                </div>
+
+                <div class="social-icons">
+                    <a href="https://github.com/Smrithi-krishna" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+                        <i class="fa-brands fa-github" aria-hidden="true"></i>
+                    </a>
+                    <a href="https://www.linkedin.com/in/smrithi-krishna-741a37374/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+                        <i class="fa-brands fa-linkedin" aria-hidden="true"></i>
+                    </a>
+                    <a href="mailto:smrithikrishna29@gmail.com" aria-label="Email">
+                        <i class="fa-solid fa-envelope" aria-hidden="true"></i>
+                    </a>
+                </div>
+            </div>
+
+            <div class="contact-form-card">
+                <form
+                    action="https://api.web3forms.com/submit"
+                    method="POST"
+                    id="contactForm"
+                >
+                    <input type="hidden" name="access_key" value="64b8e744-a747-41b3-a62b-e8c4130444ab">
+
+                    <div class="form-group">
+                        <label for="contact-name">Your Name</label>
+                        <input id="contact-name" type="text" name="name" placeholder="Jane Doe" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="contact-email">Your Email</label>
+                        <input id="contact-email" type="email" name="email" placeholder="jane@example.com" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="contact-message">Your Message</label>
+                        <textarea id="contact-message" name="message" rows="5" placeholder="Tell me about your project or opportunity..." required></textarea>
+                    </div>
+
+                    <button type="submit" class="btn-submit">
+                        <span>Send Message</span>
+                        <i class="fa-regular fa-paper-plane" aria-hidden="true"></i>
+                    </button>
+
+                    <p id="success-message" role="status">
+                        Message sent successfully! I'll get back to you soon.
+                    </p>
+                </form>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<!-- =========================================================
+     FOOTER
+========================================================= -->
+
+<footer class="footer">
+    <div class="footer-container">
+        <div class="footer-brand">
+            <div class="footer-logo">
+                <img src="logo.png" alt="Smrithi Krishna Logo">
+                <h3>Smrithi Krishna</h3>
+            </div>
+            <p>
+                Computer Science Engineering Student &middot;
+                Aspiring Software Developer passionate about
+                Web Development, Cybersecurity, AI, UI/UX,
+                and Open Source.
+            </p>
+        </div>
+
+        <div class="footer-links">
+            <h4>Quick Links</h4>
+            <a href="#projects">Products &amp; Projects</a>
+            <a href="#about-me">About</a>
+            <a href="#education">Education</a>
+            <a href="#skills">Skills</a>
+            <a href="#achievements">Achievements</a>
+            <a href="#certifications">Certifications</a>
+            <a href="#experience">Experience</a>
+            <a href="#open-source">Open Source</a>
+            <a href="#contact">Contact</a>
+        </div>
+
+        <div class="footer-social">
+            <h4>Connect</h4>
+            <div class="social-icons">
+                <a href="https://github.com/Smrithi-krishna" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+                    <i class="fa-brands fa-github" aria-hidden="true"></i>
+                </a>
+                <a href="https://www.linkedin.com/in/smrithi-krishna-741a37374/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+                    <i class="fa-brands fa-linkedin" aria-hidden="true"></i>
+                </a>
+                <a href="mailto:smrithikrishna29@gmail.com" aria-label="Email">
+                    <i class="fa-solid fa-envelope" aria-hidden="true"></i>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <div class="footer-bottom">
+        <p>&copy; 2026 Smrithi Krishna. All Rights Reserved.</p>
+    </div>
+</footer>
+
+
+<!-- =========================================================
+     PRODUCT QUICK-VIEW MODAL
+========================================================= -->
+
+<div class="product-modal" id="productModal" hidden role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="product-modal-backdrop" data-close-modal="true"></div>
+    <div class="product-modal-dialog" role="document">
+        <button type="button" class="modal-close" id="modalCloseBtn" aria-label="Close product details">
+            <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+        </button>
+
+        <div class="modal-visual" id="modalVisual"></div>
+
+        <div class="modal-body">
+            <div class="modal-meta-row">
+                <span class="modal-kicker" id="modalKicker"></span>
+                <span class="modal-counter" id="modalCounter"></span>
+            </div>
+            <h2 id="modalTitle"></h2>
+            <p class="modal-caption" id="modalCaption"></p>
+            <div class="modal-tags" id="modalTags"></div>
+            <div class="modal-links" id="modalLinks"></div>
+
+            <div class="modal-footer-nav">
+                <button type="button" class="modal-nav-btn" id="modalPrevBtn">
+                    <i class="fa-solid fa-arrow-left" aria-hidden="true"></i>
+                    Previous
+                </button>
+                <button type="button" class="modal-showcase-btn" id="modalViewIn3DBtn">
+                    <i class="fa-solid fa-vr-cardboard" aria-hidden="true"></i>
+                    Open in 3D Showcase
+                </button>
+                <button type="button" class="modal-nav-btn" id="modalNextBtn">
+                    Next
+                    <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+                </button>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+<!-- =========================================================
+     BACK TO TOP
+========================================================= -->
+
+<button id="backToTop" type="button" aria-label="Back to top" style="display: none;">
+    <i class="fa-solid fa-arrow-up" aria-hidden="true"></i>
+</button>
+
+
+<!-- =========================================================
+     SCRIPTS
+========================================================= -->
+
+<script src="projects-data.js"></script>
+<script src="lens-carousel.js"></script>
+<script src="style.js"></script>
+
+</body>
+</html>
