@@ -400,7 +400,7 @@
     let activeView = "grid";
     let currentFiltered = ALL_PROJECTS.slice();
 
-    const FILTER_ORDER = ["all", "live", "ai", "web", "uiux", "cyber", "concept"];
+    const FILTER_ORDER = ["all", "live", "ai", "web", "uiux", "cyber"];
 
     const renderFilters = () => {
         if (!filtersWrap) return;

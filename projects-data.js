@@ -225,40 +225,7 @@ window.PORTFOLIO_PROJECTS = [
     tags: ["Google ADK", "Gemini", "RAG", "Streamlit", "Cloud Run"],
     links: []
   },
-  {
-    id: "silent-shield",
-    cat: "cyber",
-    cats: ["cyber", "concept"],
-    icon: "fa-solid fa-shield-heart",
-    kicker: "Concept · Women & Child Safety",
-    title: "Silent Shield (Concept)",
-    caption: "Adaptive emergency response concept for women and child safety: the user sets the urgency and the system escalates.",
-    tags: ["Safety", "Emergency Response", "Pitch"],
-    links: []
-  },
-  {
-    id: "kmrl-smart-journey",
-    cat: "concept",
-    cats: ["concept"],
-    icon: "fa-solid fa-train-subway",
-    kicker: "Concept · Smart Mobility",
-    title: "KMRL Smart Journey Assistant (Concept)",
-    caption: "Journey-planning concept for Kochi that brings Metro, feeder bus and water metro information together in real time.",
-    tags: ["Smart Mobility", "Problem Solving", "Pitch"],
-    links: []
-  },
-  {
-    id: "hack-p-investigation",
-    cat: "cyber",
-    cats: ["cyber", "ai", "concept"],
-    icon: "fa-solid fa-user-shield",
-    kicker: "Cybersecurity · AI Agents",
-    title: "HACK'P AI Investigation Assistant (Concept)",
-    caption: "Pitch for an AI assistant that connects digital evidence using specialised AI agents, computer vision and a knowledge graph.",
-    tags: ["AI Agents", "Computer Vision", "Knowledge Graph"],
-    links: []
-  },
-  {
+  /*{
     id: "maveli-onam",
     cat: "uiux",
     cats: ["uiux"],
@@ -268,7 +235,7 @@ window.PORTFOLIO_PROJECTS = [
     caption: "Interactive Onam experience built in Figma Make for the Friends of Figma Kochi Make-a-thon 2026.",
     tags: ["Figma Make", "Interaction Design", "Prototyping"],
     links: []
-  },
+  },*/
   {
     id: "portfolio-website",
     cat: "web",
