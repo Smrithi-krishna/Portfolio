@@ -43,23 +43,19 @@ galleryImages.forEach(img => {
 
 });
 
-closeBtn.addEventListener("click", () => {
-
-    lightbox.classList.remove("active");
-    document.body.style.overflow = "auto";
-
-});
-
-lightbox.addEventListener("click", (e) => {
-
-    if (e.target === lightbox) {
-
+if (closeBtn && lightbox) {
+    closeBtn.addEventListener("click", () => {
         lightbox.classList.remove("active");
         document.body.style.overflow = "auto";
+    });
 
-    }
-
-});
+    lightbox.addEventListener("click", (e) => {
+        if (e.target === lightbox) {
+            lightbox.classList.remove("active");
+            document.body.style.overflow = "auto";
+        }
+    });
+}
 
 
 // ================================
@@ -67,14 +63,10 @@ lightbox.addEventListener("click", (e) => {
 // ================================
 
 document.addEventListener("keydown", (e) => {
-
-    if (e.key === "Escape") {
-
+    if (e.key === "Escape" && lightbox) {
         lightbox.classList.remove("active");
         document.body.style.overflow = "auto";
-
     }
-
 });
 
 
