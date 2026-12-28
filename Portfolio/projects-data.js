@@ -253,7 +253,7 @@ window.PORTFOLIO_PROJECTS = [
     cats: ["cyber", "ai", "concept"],
     icon: "fa-solid fa-user-shield",
     kicker: "Cybersecurity · AI Agents",
-    title: "HACK'KP AI Investigation Assistant (Concept)",
+    title: "HACK'P AI Investigation Assistant (Concept)",
     caption: "Pitch for an AI assistant that connects digital evidence using specialised AI agents, computer vision and a knowledge graph.",
     tags: ["AI Agents", "Computer Vision", "Knowledge Graph"],
     links: []
